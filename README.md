@@ -1,6 +1,6 @@
 <div align="left">
 
-# Aazim Quadiri (`Aizayano`)
+# Aazim Quadiri
 
 **Solo Systems Builder** · Autonomous AI Agents, Native Utilities, Data/RAG Tooling & Cloud Runtimes
 
@@ -13,27 +13,30 @@
 
 ---
 
-### About
+### Contribution Telemetry
 
-I'm an independent developer based in India (`IST · UTC+5:30`) building across **agentic AI architectures**, **native desktop/Android apps**, **local-first image tools**, and **data/RAG pipelines**. The public repositories on this profile are only a fraction of my work; the majority of my production systems and experiments remain private.
+<div align="left">
+  <img src="./assets/activity.svg" alt="Aazim Quadiri Contribution Telemetry" width="100%" />
+</div>
 
 ---
 
-### What I Build
+### Public Repositories
 
-#### Autonomous AI & Agentic Systems
-- **xCAPINF & xOne (`x1`)** *(Private · Planned MIT Open-Source)* — End-to-end autonomous AI agent platform (`React WebUI`, `60fps Remote Browser`, `Science/Maps MCP`, `SymPy`, `SQLite FTS5`) and its `~150 MB` RAM headless container runtime.
-- **Qouncil** — Multi-agent consensus, structured debate, and collaborative deliberation engine.
-- **GitChat & ChaData** — Conversational codebase exploration for GitHub/GitLab repos and semantic retrieval over datasets.
+| Repository | Description | Stack |
+| :--- | :--- | :--- |
+| [**`edith-voice-assistant`**](https://github.com/aizayano/edith-voice-assistant) | Lightweight Python AI voice assistant with Edge-TTS, Windows OS automation, and OpenAI LLM integration. | `Python` |
+| [**`convertlab`**](https://github.com/aizayano/convertlab) | 100% offline, client-side batch image & PDF converter in a single HTML file with zero server uploads. | `HTML5 Canvas` · `JS` |
+| [**`pixelforge`**](https://github.com/aizayano/pixelforge) | Offline browser-based image processing & pixel-art conversion utility with zero uploads. | `HTML5` · `JS` |
 
-#### Native Apps, Data & Developer Utilities
-- **ARCT** — Personal Android AI client featuring live web search, fetch, and deep reasoning.
-- **Screenie & ConvertLab** — Windows screen recorder with real-time background auto-editing + manual editor, and a multi-format file converter.
-- **AutoEDA** — Automated exploratory data analysis and insight synthesis.
+---
 
-#### Creative, Image Processing & Experimental
-- **InpaintStudio, PixelForge, Pixify & Peel Banana** — Local-first image inpainting, authentic pixel-art conversion, lossless compression, and artifact cleanup utilities.
-- **PoseIT, AInfluenza & Fakely** — Dynamic camera/pose reference generator, persona synthesizer, and interactive live-stream simulator.
+### Flagship Private Systems
+
+- **xCAPINF & xOne (`x1`)** *(Private · Planned MIT Open-Source)* — End-to-end autonomous AI agent platform featuring a React workbench, 60fps remote Chromium control, 200M+ paper scientific MCP, OpenStreetMap geocoding, deterministic SymPy math, SQLite FTS5 recall, and `xOne`, an ultra-lightweight (`~150 MB` RAM) container edition.
+- **Qouncil, GitChat & ChaData** — Multi-agent consensus & structured debate engine, conversational codebase explorer for GitHub/GitLab, and semantic dataset querying.
+- **ARCT & Screenie** — Personal Android AI client with live web fetch/reasoning, and a Windows screen recorder with real-time background auto-editing.
+- **AutoEDA, InpaintStudio, Pixify & Peel Banana** — Automated exploratory data analysis, local-first image inpainting, lossless compression, and artifact cleanup utilities.
 
 ---
 
@@ -48,15 +51,4 @@ I'm an independent developer based in India (`IST · UTC+5:30`) building across 
 
 ---
 
-### GitHub Activity
-
-> Note: Most commits happen inside private repositories; private contribution counts are reflected in my profile activity.
-
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=aizayano&show_icons=true&hide_border=true&bg_color=09090b&title_color=f4f4f5&text_color=a1a1aa&icon_color=38bdf8" alt="Aizayano GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aizayano&layout=compact&hide_border=true&bg_color=09090b&title_color=f4f4f5&text_color=a1a1aa" alt="Top Languages" height="165" />
-</div>
-
----
-
-<sub>Building solo in private · Open to serious engineering collaborations</sub>
+<sub>IST (UTC+5:30) · Building mostly in private · Open to serious engineering collaborations</sub>
