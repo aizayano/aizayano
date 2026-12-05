@@ -1,0 +1,30 @@
+<svg width="860" height="92" viewBox="0 0 860 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="859" height="91" rx="6" fill="#09090b" stroke="#27272a"/>
+
+  <!-- Connectors -->
+  <line x1="176" y1="46" x2="196" y2="46" stroke="#3f3f46"/>
+  <line x1="344" y1="46" x2="364" y2="46" stroke="#3f3f46"/>
+  <line x1="512" y1="46" x2="532" y2="46" stroke="#3f3f46"/>
+  <line x1="680" y1="46" x2="700" y2="46" stroke="#38bdf8"/>
+
+  <!-- 5 Steps -->
+  <rect x="20" y="20" width="156" height="52" rx="4" fill="#111114" stroke="#27272a"/>
+  <text x="32" y="40" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">01</text>
+  <text x="32" y="57" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">FIRST PRINCIPLES</text>
+
+  <rect x="196" y="20" width="148" height="52" rx="4" fill="#111114" stroke="#27272a"/>
+  <text x="208" y="40" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">02</text>
+  <text x="208" y="57" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">BUILD IN PRIVATE</text>
+
+  <rect x="364" y="20" width="148" height="52" rx="4" fill="#111114" stroke="#27272a"/>
+  <text x="376" y="40" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">03</text>
+  <text x="376" y="57" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">HARDEN &amp; ISOLATE</text>
+
+  <rect x="532" y="20" width="148" height="52" rx="4" fill="#111114" stroke="#27272a"/>
+  <text x="544" y="40" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">04</text>
+  <text x="544" y="57" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">SHIP LEAN</text>
+
+  <rect x="700" y="20" width="140" height="52" rx="4" fill="#0c131d" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="712" y="40" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">05</text>
+  <text x="712" y="57" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">SELECTIVE OSS</text>
+</svg>
