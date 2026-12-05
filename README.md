@@ -4,13 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com/?lines=Solo+Systems+Builder;Autonomous+AI+Agents+%26+Cloud+Runtimes;Multi-Agent+Debate%2C+RAG+%26+AutoEDA;Native+Android+%26+Windows+Utilities;Local-First+Image+Inpainting+%26+Tooling;Building+Mostly+in+Private+%C2%B7+IST&font=JetBrains+Mono&center=true&width=580&height=38&color=38BDF8&vCenter=true&pause=1100&size=16" alt="Aazim Quadiri" />
 </p>
 
-<p align="center">
-  <a href="https://x.com/captainfinite"><img src="https://img.shields.io/badge/-111114?style=for-the-badge&logo=x&logoColor=white" height="34" alt="X"></a>&nbsp;
-  <a href="https://github.com/aizayano"><img src="https://img.shields.io/badge/-111114?style=for-the-badge&logo=github&logoColor=white" height="34" alt="GitHub"></a>&nbsp;
-  <a href="https://t.me/captainfinite"><img src="https://img.shields.io/badge/-111114?style=for-the-badge&logo=telegram&logoColor=white" height="34" alt="Telegram"></a>&nbsp;
-  <a href="https://www.instagram.com/captainfinite"><img src="https://img.shields.io/badge/-111114?style=for-the-badge&logo=instagram&logoColor=white" height="34" alt="Instagram"></a>
-</p>
-
 <div align="center">
 
 Most of what I build lives in private repositories — shipping real systems solo first, open-sourcing selectively.
