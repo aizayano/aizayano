@@ -67,11 +67,7 @@ Most of what I build lives in private repositories — shipping real systems sol
 
 ---
 
-## Contribution Telemetry
-
-<img src="https://raw.githubusercontent.com/aizayano/aizayano/main/assets/activity.svg" width="100%" alt="Aazim Quadiri Contribution Telemetry">
-
-<br><br>
+<br>
 
 <div align="center">
 
