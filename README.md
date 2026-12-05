@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/aizayano/aizayano/main/assets/hero.svg" width="100%" alt="Aazim Quadiri · Solo Systems Builder">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Solo+Systems+Builder;Autonomous+AI+Agents+%26+Cloud+Runtimes;Native+Utilities+%26+Data%2FRAG+Tooling;Building+Mostly+in+Private&font=JetBrains+Mono&center=true&width=520&height=36&color=38BDF8&vCenter=true&pause=1200&size=16" alt="Aazim Quadiri" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Solo+Systems+Builder;Autonomous+AI+Agents+%26+Cloud+Runtimes;Multi-Agent+Debate%2C+RAG+%26+AutoEDA;Native+Android+%26+Windows+Utilities;Local-First+Image+Inpainting+%26+Tooling;Building+Mostly+in+Private+%C2%B7+IST&font=JetBrains+Mono&center=true&width=580&height=38&color=38BDF8&vCenter=true&pause=1100&size=16" alt="Aazim Quadiri" />
 </p>
 
 <p align="center">
