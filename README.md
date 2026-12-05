@@ -61,6 +61,6 @@ Most of what I build lives in private repositories — shipping real systems sol
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,sqlite,html,css,flutter,cloudflare,bash,linux,docker,git&theme=dark" alt="Python, TypeScript, JavaScript, React, Node.js, SQLite, HTML, CSS, Flutter, Cloudflare, Bash, Linux, Docker, Git">
+<img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,sqlite,html,css,flutter&theme=dark" alt="Python, TypeScript, JavaScript, React, Node.js, SQLite, HTML, CSS, Flutter">
 
 </div>
