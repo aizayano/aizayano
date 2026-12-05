@@ -1,1 +1,75 @@
 
+<svg width="750" height="162" viewBox="0 0 750 162" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="749" height="161" rx="6" fill="#09090b" stroke="#27272a"/>
+
+  <!-- Header -->
+  <text x="24" y="30" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">CONTRIBUTION TELEMETRY // @aizayano</text>
+  <text x="726" y="30" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">UPDATED 2026-12-05</text>
+  <line x1="24" y1="42" x2="726" y2="42" stroke="#18181b"/>
+
+  <!-- Key Metrics -->
+  <text x="24" y="64" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700">2,519</text>
+  <text x="92" y="64" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">contributions in the last year (public + private)</text>
+
+  <text x="530" y="64" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">REPOS: 3 public</text>
+  <text x="646" y="64" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">STARS: 1</text>
+
+  <!-- 52-Week Contribution Bar -->
+  <line x1="24" y1="129" x2="726" y2="129" stroke="#27272a"/>
+  <rect x="24.0" y="124" width="8" height="4" rx="1.5" fill="#a1a1aa" fill-opacity="0.28"/>
+  <rect x="37.5" y="121" width="8" height="7" rx="1.5" fill="#a1a1aa" fill-opacity="0.28"/>
+  <rect x="51.0" y="123" width="8" height="5" rx="1.5" fill="#a1a1aa" fill-opacity="0.28"/>
+  <rect x="64.5" y="119" width="8" height="9" rx="1.5" fill="#a1a1aa" fill-opacity="0.28"/>
+  <rect x="78.0" y="116" width="8" height="12" rx="1.5" fill="#a1a1aa" fill-opacity="0.28"/>
+  <rect x="91.5" y="120" width="8" height="8" rx="1.5" fill="#a1a1aa" fill-opacity="0.28"/>
+  <rect x="105.0" y="122" width="8" height="6" rx="1.5" fill="#a1a1aa" fill-opacity="0.28"/>
+  <rect x="118.5" y="118" width="8" height="10" rx="1.5" fill="#a1a1aa" fill-opacity="0.28"/>
+  <rect x="132.0" y="114" width="8" height="14" rx="1.5" fill="#a1a1aa" fill-opacity="0.55"/>
+  <rect x="145.5" y="117" width="8" height="11" rx="1.5" fill="#a1a1aa" fill-opacity="0.28"/>
+  <rect x="159.0" y="112" width="8" height="16" rx="1.5" fill="#a1a1aa" fill-opacity="0.55"/>
+  <rect x="172.5" y="115" width="8" height="13" rx="1.5" fill="#a1a1aa" fill-opacity="0.28"/>
+  <rect x="186.0" y="119" width="8" height="9" rx="1.5" fill="#a1a1aa" fill-opacity="0.28"/>
+  <rect x="199.5" y="113" width="8" height="15" rx="1.5" fill="#a1a1aa" fill-opacity="0.55"/>
+  <rect x="213.0" y="110" width="8" height="18" rx="1.5" fill="#38bdf8" fill-opacity="0.55"/>
+  <rect x="226.5" y="116" width="8" height="12" rx="1.5" fill="#a1a1aa" fill-opacity="0.28"/>
+  <rect x="240.0" y="114" width="8" height="14" rx="1.5" fill="#a1a1aa" fill-opacity="0.55"/>
+  <rect x="253.5" y="108" width="8" height="20" rx="1.5" fill="#38bdf8" fill-opacity="0.55"/>
+  <rect x="267.0" y="111" width="8" height="17" rx="1.5" fill="#a1a1aa" fill-opacity="0.55"/>
+  <rect x="280.5" y="115" width="8" height="13" rx="1.5" fill="#a1a1aa" fill-opacity="0.28"/>
+  <rect x="294.0" y="109" width="8" height="19" rx="1.5" fill="#38bdf8" fill-opacity="0.55"/>
+  <rect x="307.5" y="106" width="8" height="22" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="321.0" y="112" width="8" height="16" rx="1.5" fill="#a1a1aa" fill-opacity="0.55"/>
+  <rect x="334.5" y="110" width="8" height="18" rx="1.5" fill="#38bdf8" fill-opacity="0.55"/>
+  <rect x="348.0" y="104" width="8" height="24" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="361.5" y="107" width="8" height="21" rx="1.5" fill="#38bdf8" fill-opacity="0.55"/>
+  <rect x="375.0" y="113" width="8" height="15" rx="1.5" fill="#a1a1aa" fill-opacity="0.55"/>
+  <rect x="388.5" y="109" width="8" height="19" rx="1.5" fill="#38bdf8" fill-opacity="0.55"/>
+  <rect x="402.0" y="105" width="8" height="23" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="415.5" y="108" width="8" height="20" rx="1.5" fill="#38bdf8" fill-opacity="0.55"/>
+  <rect x="429.0" y="111" width="8" height="17" rx="1.5" fill="#a1a1aa" fill-opacity="0.55"/>
+  <rect x="442.5" y="103" width="8" height="25" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="456.0" y="106" width="8" height="22" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="469.5" y="110" width="8" height="18" rx="1.5" fill="#38bdf8" fill-opacity="0.55"/>
+  <rect x="483.0" y="107" width="8" height="21" rx="1.5" fill="#38bdf8" fill-opacity="0.55"/>
+  <rect x="496.5" y="102" width="8" height="26" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="510.0" y="104" width="8" height="24" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="523.5" y="109" width="8" height="19" rx="1.5" fill="#38bdf8" fill-opacity="0.55"/>
+  <rect x="537.0" y="105" width="8" height="23" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="550.5" y="101" width="8" height="27" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="564.0" y="106" width="8" height="22" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="577.5" y="103" width="8" height="25" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="591.0" y="100" width="8" height="28" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="604.5" y="104" width="8" height="24" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="618.0" y="108" width="8" height="20" rx="1.5" fill="#38bdf8" fill-opacity="0.55"/>
+  <rect x="631.5" y="102" width="8" height="26" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="645.0" y="99" width="8" height="29" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="658.5" y="103" width="8" height="25" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="672.0" y="106" width="8" height="22" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="685.5" y="100" width="8" height="28" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="699.0" y="98" width="8" height="30" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="712.5" y="101" width="8" height="27" rx="1.5" fill="#38bdf8" fill-opacity="0.9"/>
+
+  <!-- Footer -->
+  <text x="24" y="148" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">52W ACTIVITY CADENCE</text>
+  <text x="726" y="148" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">PRIMARY STACK: PYTHON · TYPESCRIPT · NODE.JS · HTML5</text>
+</svg>
