@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://x.com/captainfinite"><img src="https://img.shields.io/badge/-111114?style=flat-square&logo=x&logoColor=white" height="26" alt="X"></a>&nbsp;
-  <a href="https://github.com/aizayano"><img src="https://img.shields.io/badge/-111114?style=flat-square&logo=github&logoColor=white" height="26" alt="GitHub"></a>&nbsp;
-  <a href="https://t.me/captainfinite"><img src="https://img.shields.io/badge/-111114?style=flat-square&logo=telegram&logoColor=white" height="26" alt="Telegram"></a>&nbsp;
-  <a href="https://www.instagram.com/captainfinite"><img src="https://img.shields.io/badge/-111114?style=flat-square&logo=instagram&logoColor=white" height="26" alt="Instagram"></a>
+  <a href="https://x.com/captainfinite"><img src="https://img.shields.io/badge/-111114?style=for-the-badge&logo=x&logoColor=white" height="34" alt="X"></a>&nbsp;
+  <a href="https://github.com/aizayano"><img src="https://img.shields.io/badge/-111114?style=for-the-badge&logo=github&logoColor=white" height="34" alt="GitHub"></a>&nbsp;
+  <a href="https://t.me/captainfinite"><img src="https://img.shields.io/badge/-111114?style=for-the-badge&logo=telegram&logoColor=white" height="34" alt="Telegram"></a>&nbsp;
+  <a href="https://www.instagram.com/captainfinite"><img src="https://img.shields.io/badge/-111114?style=for-the-badge&logo=instagram&logoColor=white" height="34" alt="Instagram"></a>
 </p>
 
 <div align="center">
