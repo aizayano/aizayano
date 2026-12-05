@@ -1,56 +1,38 @@
-<svg width="860" height="168" viewBox="0 0 860 168" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="860" height="148" viewBox="0 0 860 148" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="860" y2="168" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#09090b"/>
-      <stop offset="65%" stop-color="#0c0e14"/>
-      <stop offset="100%" stop-color="#09090b"/>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="859" height="147" rx="8"/>
+    </clipPath>
+    <linearGradient id="curveFade" x1="360" y1="0" x2="860" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.12"/>
     </linearGradient>
-    <radialGradient id="glow" cx="740" cy="84" r="140" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    <radialGradient id="ambient" cx="760" cy="74" r="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="0.8" fill="rgba(255,255,255,0.06)"/>
-    </pattern>
   </defs>
 
-  <rect x="0.5" y="0.5" width="859" height="167" rx="8" fill="url(#bgGrad)" stroke="#27272a"/>
-  <rect x="1" y="1" width="858" height="166" rx="7.5" fill="url(#dots)"/>
-  <rect x="1" y="1" width="858" height="166" rx="7.5" fill="url(#glow)"/>
+  <g clip-path="url(#cardClip)">
+    <rect width="860" height="148" fill="#0d1117"/>
+    <rect width="860" height="148" fill="url(#ambient)"/>
 
-  <!-- Left Content -->
-  <circle cx="34" cy="34" r="3.5" fill="#38bdf8">
-    <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite"/>
-  </circle>
-  <text x="46" y="38" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.4">SOLO SYSTEMS BUILDER // IST (UTC+5:30)</text>
+    <!-- Abstract Topographic Contour Curves -->
+    <path d="M360 164 C470 110, 560 142, 670 76 C745 31, 805 46, 875 12" stroke="rgba(255,255,255,0.05)" stroke-width="1.2"/>
+    <path d="M410 168 C510 92, 595 126, 700 64 C770 22, 820 34, 880 -4" stroke="rgba(255,255,255,0.08)" stroke-width="1.2"/>
+    <path d="M460 172 C555 76, 635 110, 730 52 C795 12, 835 22, 885 -18" stroke="url(#curveFade)" stroke-width="1.4"/>
+    <path d="M515 176 C600 64, 675 94, 760 40 C815 5, 845 14, 890 -28" stroke="rgba(255,255,255,0.05)" stroke-width="1.2"/>
 
-  <text x="30" y="92" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-1">Aazim Quadiri</text>
-  <text x="30" y="122" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Autonomous AI Agents · Native Utilities · Data / RAG Tooling · Cloud Runtimes</text>
+    <!-- Minimal Anchor Node -->
+    <circle cx="730" cy="52" r="3" fill="#38bdf8"/>
+    <circle cx="730" cy="52" r="9" stroke="#38bdf8" stroke-opacity="0.25"/>
+  </g>
 
-  <text x="30" y="148" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">@aizayano · private-first engineering</text>
+  <rect x="0.5" y="0.5" width="859" height="147" rx="8" stroke="#30363d"/>
 
-  <!-- Right Animated Signal Topology (Native SMIL, CSP-safe) -->
-  <path d="M560 84 H676" stroke="rgba(255,255,255,0.14)" stroke-dasharray="6 6">
-    <animate attributeName="stroke-dashoffset" from="48" to="0" dur="2.4s" repeatCount="indefinite"/>
-  </path>
-  <path d="M610 52 C645 52, 650 84, 676 84" stroke="rgba(56,189,248,0.38)" stroke-dasharray="6 6">
-    <animate attributeName="stroke-dashoffset" from="48" to="0" dur="2.4s" repeatCount="indefinite"/>
-  </path>
-  <path d="M610 116 C645 116, 650 84, 676 84" stroke="rgba(255,255,255,0.14)" stroke-dasharray="6 6">
-    <animate attributeName="stroke-dashoffset" from="48" to="0" dur="2.4s" repeatCount="indefinite"/>
-  </path>
-
-  <circle cx="740" cy="84" r="46" stroke="rgba(255,255,255,0.1)" stroke-dasharray="3 5">
-    <animateTransform attributeName="transform" type="rotate" from="0 740 84" to="360 740 84" dur="18s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="740" cy="84" r="30" stroke="rgba(56,189,248,0.28)"/>
-  <circle cx="740" cy="84" r="14" fill="#0c131d" stroke="#38bdf8" stroke-opacity="0.6"/>
-  <circle cx="740" cy="84" r="4" fill="#38bdf8">
-    <animate attributeName="r" values="3.5;5;3.5" dur="2.8s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.65;1;0.65" dur="2.8s" repeatCount="indefinite"/>
-  </circle>
-
-  <circle cx="610" cy="52" r="2.5" fill="#38bdf8" fill-opacity="0.75"/>
-  <circle cx="560" cy="84" r="2.5" fill="#a1a1aa" fill-opacity="0.5"/>
-  <circle cx="610" cy="116" r="2.5" fill="#a1a1aa" fill-opacity="0.4"/>
+  <!-- Clean Editorial Typography -->
+  <text x="36" y="42" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.2">@aizayano · private-first lab</text>
+  <text x="36" y="88" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8">Aazim Quadiri</text>
+  <text x="36" y="118" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Solo Systems Builder · Autonomous AI Agents, Native Utilities &amp; Cloud Runtimes</text>
 </svg>
