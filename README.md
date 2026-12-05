@@ -19,8 +19,6 @@ Most of what I build lives in private repositories — shipping real systems sol
 
 ---
 
-## Proof of Work
-
 <details open>
   <summary><h3>Public Repositories</h3></summary>
 
@@ -36,7 +34,6 @@ Most of what I build lives in private repositories — shipping real systems sol
   <summary><h3>Private Systems &amp; Projects</h3></summary>
 
 - **xCAPINF • xOne** *(Planned MIT Open-Source)* — End-to-end autonomous AI agent platform (`React WebUI`, 60fps remote Chromium control, 200M+ paper scientific MCP, OpenStreetMap geocoding, deterministic SymPy math, SQLite FTS5 recall) paired with **xOne**, an ultra-lightweight `~150 MB` RAM container edition.
-- **xCAPINF • xCore & xTera** — Lightweight headless agent core for CLI, Telegram, Discord, and Email (`xCore`), and an experimental auxiliary tooling sandbox (`xTera`).
 - **Qouncil** — Multi-agent consensus, structured debate, and collaborative deliberation engine.
 - **GitChat** — Conversational codebase exploration assistant for GitHub and GitLab repositories.
 - **DataChat** — Conversational dataset querying and analysis via semantic retrieval.
