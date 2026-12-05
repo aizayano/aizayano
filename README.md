@@ -15,9 +15,7 @@
 
 ### Contribution Telemetry
 
-<div align="left">
-  <img src="./assets/activity.svg" alt="Aazim Quadiri Contribution Telemetry" width="100%" />
-</div>
+![Aazim Quadiri Contribution Telemetry](https://raw.githubusercontent.com/aizayano/aizayano/main/assets/activity.svg)
 
 ---
 
