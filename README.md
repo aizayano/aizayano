@@ -31,10 +31,15 @@
 
 ### Flagship Private Systems
 
-- **xCAPINF & xOne (`x1`)** *(Private · Planned MIT Open-Source)* — End-to-end autonomous AI agent platform featuring a React workbench, 60fps remote Chromium control, 200M+ paper scientific MCP, OpenStreetMap geocoding, deterministic SymPy math, SQLite FTS5 recall, and `xOne`, an ultra-lightweight (`~150 MB` RAM) container edition.
-- **Qouncil, GitChat & ChaData** — Multi-agent consensus & structured debate engine, conversational codebase explorer for GitHub/GitLab, and semantic dataset querying.
-- **ARCT & Screenie** — Personal Android AI client with live web fetch/reasoning, and a Windows screen recorder with real-time background auto-editing.
-- **AutoEDA, InpaintStudio, Pixify & Peel Banana** — Automated exploratory data analysis, local-first image inpainting, lossless compression, and artifact cleanup utilities.
+- **xCAPINF • xOne** *(Planned MIT Open-Source)* — End-to-end autonomous AI agent platform (`React WebUI`, 60fps remote Chromium control, 200M+ paper scientific MCP, OpenStreetMap geocoding, deterministic SymPy math, SQLite FTS5 recall) paired with **xOne**, an ultra-lightweight `~150 MB` RAM container edition.
+- **Qouncil** — Multi-agent consensus, structured debate, and collaborative deliberation engine.
+- **GitChat** — Conversational codebase exploration assistant for GitHub and GitLab repositories.
+- **ChaData** — Conversational dataset querying and analysis via semantic retrieval.
+- **ARCT** — Personal Android AI client with live web search, fetch, and deep reasoning.
+- **Screenie** — Windows screen recorder with real-time background auto-editing and built-in manual post-editor.
+- **AutoEDA** — Automated exploratory data analysis and insight synthesis pipeline.
+- **InpaintStudio** — Local-first image inpainting and selective restoration utility.
+- **Peel Banana** — Lightweight image cleanup and artifact removal tool.
 
 ---
 
