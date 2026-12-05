@@ -5,12 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://x.com/captainfinite"><img src="https://img.shields.io/badge/X-@captainfinite-09090b?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>&nbsp;
-  <a href="https://github.com/aizayano"><img src="https://img.shields.io/badge/GitHub-@aizayano-09090b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>&nbsp;
-  <a href="https://t.me/captainfinite"><img src="https://img.shields.io/badge/Telegram-@captainfinite-09090b?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>&nbsp;
-  <a href="https://www.instagram.com/captainfinite"><img src="https://img.shields.io/badge/Instagram-@captainfinite-09090b?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>&nbsp;
-  <a href="https://github.com/aizayano?tab=repositories&sort=stargazers"><img src="https://custom-icon-badges.demolab.com/github/stars/aizayano?color=09090b&labelColor=18181b&style=for-the-badge&logo=star&logoColor=38bdf8" alt="Stars"></a>&nbsp;
-  <a href="https://github.com/aizayano?tab=followers"><img src="https://custom-icon-badges.demolab.com/github/followers/aizayano?color=09090b&labelColor=18181b&style=for-the-badge&logo=person-add&label=Followers&logoColor=38bdf8" alt="Followers"></a>
+  <a href="https://x.com/captainfinite"><img src="https://img.shields.io/badge/-09090b?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>&nbsp;
+  <a href="https://github.com/aizayano"><img src="https://img.shields.io/badge/-09090b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>&nbsp;
+  <a href="https://t.me/captainfinite"><img src="https://img.shields.io/badge/-09090b?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>&nbsp;
+  <a href="https://www.instagram.com/captainfinite"><img src="https://img.shields.io/badge/-09090b?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
 <div align="center">
@@ -22,11 +20,6 @@ Most of what I build lives in private repositories — shipping real systems sol
 ---
 
 ## Proof of Work
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/aizayano/aizayano/main/assets/card-xcapinf.svg" width="49%" alt="xCAPINF • xOne">
-  <img src="https://raw.githubusercontent.com/aizayano/aizayano/main/assets/card-spaceclaw.svg" width="49%" alt="SpaceClaw & Qouncil">
-</p>
 
 <details open>
   <summary><h3>Public Repositories</h3></summary>
@@ -42,7 +35,6 @@ Most of what I build lives in private repositories — shipping real systems sol
 <details open>
   <summary><h3>Private Systems &amp; Projects</h3></summary>
 
-- **SpaceClaw** — Flagship autonomous agent featuring stealth browser automation, anti-detect profiles, and self-evolving workflows.
 - **xCAPINF • xOne** *(Planned MIT Open-Source)* — End-to-end autonomous AI agent platform (`React WebUI`, 60fps remote Chromium control, 200M+ paper scientific MCP, OpenStreetMap geocoding, deterministic SymPy math, SQLite FTS5 recall) paired with **xOne**, an ultra-lightweight `~150 MB` RAM container edition.
 - **xCAPINF • xCore & xTera** — Lightweight headless agent core for CLI, Telegram, Discord, and Email (`xCore`), and an experimental auxiliary tooling sandbox (`xTera`).
 - **Qouncil** — Multi-agent consensus, structured debate, and collaborative deliberation engine.
