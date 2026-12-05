@@ -64,15 +64,3 @@ Most of what I build lives in private repositories — shipping real systems sol
 <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,sqlite,html,css,bash,linux,docker,git&theme=dark" alt="Python, TypeScript, JavaScript, React, Node.js, SQLite, HTML, CSS, Bash, Linux, Docker, Git">
 
 </div>
-
----
-
-<br>
-
-<div align="center">
-
-<i>Building mostly in private,</i>
-
-<b>Aazim Quadiri</b>
-
-</div>
