@@ -19,7 +19,7 @@ Most of what I build lives in private repositories — shipping real systems sol
 | :--- | :--- | :--- |
 | [**`edith-voice-assistant`**](https://github.com/aizayano/edith-voice-assistant) | Lightweight Python AI voice assistant with Edge-TTS, Windows OS automation, and OpenAI LLM integration. | `Python` |
 | [**`convertlab`**](https://github.com/aizayano/convertlab) | 100% offline, client-side batch image & PDF converter in a single HTML file with zero server uploads. | `HTML5 Canvas` · `JS` |
-| [**`pixelforge`**](https://github.com/aizayano/pixelforge) | Offline browser-based image processing & pixel-art conversion utility with zero uploads. | `HTML5` · `JS` |
+| [**`pixlu`**](https://github.com/aizayano/pixlu) | Pure client-side pixel art studio and image processing utility with zero uploads. | `HTML5` · `JS` |
 
 </details>
 
