@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" role="img" aria-labelledby="g1t">
+<title id="g1t">ConvertLab — Convert images in batches or export a PDF offline. JavaScript  /  Canvas</title>
+<defs><clipPath id="g1crop"><rect width="900" height="160"/></clipPath>
+<linearGradient id="g1steel" x1="0" x2=".56" y1="0" y2=".55"><stop stop-color="#859aba"/><stop offset=".6" stop-color="#273447"/><stop offset="1" stop-color="#01040a"/></linearGradient>
+<linearGradient id="g1fade"><stop stop-color="#010204" offset=".54"/><stop stop-color="#010204" offset=".62" stop-opacity=".94"/><stop stop-color="#010204" offset=".8" stop-opacity="0"/><stop stop-color="#010204" offset="1" stop-opacity=".88"/></linearGradient>
+<style>text{font-family:Arial,Helvetica,sans-serif}.name{font-weight:700;letter-spacing:-1px;font-size:35px;fill:white}.desc{font-size:19px;fill:#d1d9e5}.meta{font-size:15px;letter-spacing:1px;fill:#85bcfc}
+@media (max-width:620px){.desc{font-size:25px}.meta{font-size:21px}.name{font-size:39px}.art{transform:translate(90px,0)}}
+</style></defs>
+<rect width="900" height="160" fill="#010204"/>
+<g clip-path="url(#g1crop)"><g class="art"><path d="M430 180l164-205h174L595 180Z" fill="url(#g1steel)" /><path d="M430 180l164-205" fill="none" stroke="#8298b2" stroke-width="1" opacity="0.6"/>
+<path d="M486 180l164-205h174L651 180Z" fill="url(#g1steel)" /><path d="M486 180l164-205" fill="none" stroke="#8298b2" stroke-width="1" opacity="0.6"/>
+<path d="M542 180l164-205h174L707 180Z" fill="url(#g1steel)" /><path d="M542 180l164-205" fill="none" stroke="#8298b2" stroke-width="1" opacity="0.6"/>
+<path d="M598 180l164-205h174L763 180Z" fill="url(#g1steel)" /><path d="M598 180l164-205" fill="none" stroke="#8298b2" stroke-width="1" opacity="0.6"/>
+<path d="M654 180l164-205h174L819 180Z" fill="url(#g1steel)" /><path d="M654 180l164-205" fill="none" stroke="#3bb8ff" stroke-width="3" opacity="1"/>
+<path d="M654 180l164-205" fill="none" stroke="#008aff" stroke-width="15" opacity="0.16"/>
+<path d="M710 180l164-205h174L875 180Z" fill="url(#g1steel)" /><path d="M710 180l164-205" fill="none" stroke="#8298b2" stroke-width="1" opacity="0.6"/>
+<path d="M766 180l164-205h174L931 180Z" fill="url(#g1steel)" /><path d="M766 180l164-205" fill="none" stroke="#8298b2" stroke-width="1" opacity="0.6"/>
+<rect width="900" height="160" fill="url(#g1fade)"/></g></g>
+<text x="38" y="56" class="name">ConvertLab</text>
+<text x="38" y="94" class="desc">Convert images in batches or export a PDF offline.</text>
+<text x="38" y="131" class="meta">JavaScript  /  Canvas</text>
+<path d="M843 45l21-21m-19 0h19v19" stroke="#ffca14" fill="none" stroke-width="3.5"/>
+</svg>

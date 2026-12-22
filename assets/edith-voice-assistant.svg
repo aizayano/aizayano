@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" role="img" aria-labelledby="g0t">
+<title id="g0t">E.D.I.T.H. — Control Windows apps and audio by voice. Python  /  Edge TTS</title>
+<defs><clipPath id="g0crop"><rect width="900" height="160"/></clipPath>
+<linearGradient id="g0steel" x1="0" x2=".56" y1="0" y2=".55"><stop stop-color="#859aba"/><stop offset=".6" stop-color="#273447"/><stop offset="1" stop-color="#01040a"/></linearGradient>
+<linearGradient id="g0fade"><stop stop-color="#010204" offset=".54"/><stop stop-color="#010204" offset=".62" stop-opacity=".94"/><stop stop-color="#010204" offset=".8" stop-opacity="0"/><stop stop-color="#010204" offset="1" stop-opacity=".88"/></linearGradient>
+<style>text{font-family:Arial,Helvetica,sans-serif}.name{font-weight:700;letter-spacing:-1px;font-size:35px;fill:white}.desc{font-size:19px;fill:#d1d9e5}.meta{font-size:15px;letter-spacing:1px;fill:#85bcfc}
+@media (max-width:620px){.desc{font-size:25px}.meta{font-size:21px}.name{font-size:39px}.art{transform:translate(90px,0)}}
+</style></defs>
+<rect width="900" height="160" fill="#010204"/>
+<g clip-path="url(#g0crop)"><g class="art"><path d="M485 88C580 -50 624 247 713 75S846 245 935 38" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.15362096249537358"/>
+<path d="M485 88.88C580 -47.36 624 243.48 713 75.22S846 241.832 935 38.88" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.15427766174850555"/>
+<path d="M485 89.76C580 -44.72 624 239.96 713 75.44S846 238.664 935 39.76" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.1550534602493141"/>
+<path d="M485 90.64C580 -42.08 624 236.44 713 75.66S846 235.496 935 40.64" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.15596995788652984"/>
+<path d="M485 91.52C580 -39.44 624 232.92 713 75.88S846 232.328 935 41.52" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.1570526719136214"/>
+<path d="M485 92.4C580 -36.8 624 229.4 713 76.1S846 229.16 935 42.4" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.15833174740368172"/>
+<path d="M485 93.28C580 -34.16 624 225.88 713 76.32S846 225.992 935 43.28" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.15984279655270572"/>
+<path d="M485 94.16C580 -31.52 624 222.36 713 76.54S846 222.824 935 44.16" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.16162789019925697"/>
+<path d="M485 95.04C580 -28.88 624 218.84 713 76.76S846 219.656 935 45.04" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.16373672916655063"/>
+<path d="M485 95.92C580 -26.240000000000002 624 215.32 713 76.98S846 216.488 935 45.92" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.1662280280396198"/>
+<path d="M485 96.8C580 -23.599999999999998 624 211.8 713 77.2S846 213.32 935 46.8" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.16917114990488055"/>
+<path d="M485 97.68C580 -20.96 624 208.28 713 77.42S846 210.152 935 47.68" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.17264803756673885"/>
+<path d="M485 98.56C580 -18.32 624 204.76 713 77.64S846 206.98399999999998 935 48.56" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.1767554950104393"/>
+<path d="M485 99.44C580 -15.68 624 201.24 713 77.86S846 203.816 935 49.44" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.1816078826319573"/>
+<path d="M485 100.32C580 -13.04 624 197.72 713 78.08S846 200.648 935 50.32" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.18734030127589796"/>
+<path d="M485 101.2C580 -10.400000000000006 624 194.2 713 78.3S846 197.48000000000002 935 51.2" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.1941123537318224"/>
+<path d="M485 102.08C580 -7.759999999999998 624 190.68 713 78.52S846 194.312 935 52.08" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.20211258841710117"/>
+<path d="M485 102.96000000000001C580 -5.119999999999997 624 187.16 713 78.74S846 191.144 935 52.96" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.2115637489679241"/>
+<path d="M485 103.84C580 -2.480000000000004 624 183.64 713 78.96S846 187.976 935 53.84" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.2227289758983038"/>
+<path d="M485 104.72C580 0.1599999999999966 624 180.12 713 79.18S846 184.808 935 54.72" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.23591913299451578"/>
+<path d="M485 105.6C580 2.8000000000000043 624 176.6 713 79.4S846 181.64 935 55.6" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.2515014624274595"/>
+<path d="M485 106.48C580 5.439999999999998 624 173.07999999999998 713 79.62S846 178.47199999999998 935 56.480000000000004" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.2699098095597704"/>
+<path d="M485 107.36C580 8.079999999999998 624 169.56 713 79.84S846 175.304 935 57.36" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.2916567021281714"/>
+<path d="M485 108.24C580 10.719999999999999 624 166.04000000000002 713 80.06S846 172.13600000000002 935 58.239999999999995" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.31734762011132234"/>
+<path d="M485 109.12C580 13.36 624 162.51999999999998 713 80.28S846 168.968 935 59.120000000000005" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.34769785358679506"/>
+<path d="M485 110C580 16 624 159 713 80.5S846 165.8 935 60" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.3835524179359483"/>
+<path d="M485 110.88C580 18.64 624 155.48000000000002 713 80.72S846 162.632 935 60.879999999999995" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.4259095808785818"/>
+<path d="M485 111.76C580 21.28 624 151.95999999999998 713 80.94S846 159.464 935 61.760000000000005" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.4759486563803087"/>
+<path d="M485 112.64C580 23.92 624 148.44 713 81.16S846 156.296 935 62.64" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.535062839274444"/>
+<path d="M485 113.52C580 26.560000000000002 624 144.92000000000002 713 81.38S846 153.128 935 63.519999999999996" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.604897994784475"/>
+<path d="M485 114.4C580 29.19999999999999 624 141.4 713 81.6S846 149.96 935 64.4" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.687398482930342"/>
+<path d="M485 115.28C580 31.840000000000003 624 137.88 713 81.82S846 146.79199999999997 935 65.28" fill="none" stroke="#839bbd" stroke-width="1" opacity="0.7848612936679605"/>
+<path d="M485 116.16C580 34.480000000000004 624 134.36 713 82.04S846 143.624 935 66.16" fill="none" stroke="#b6eaff" stroke-width="2" opacity="0.9"/>
+<path d="M485 117.03999999999999C580 37.120000000000005 624 130.84 713 82.26S846 140.45600000000002 935 67.03999999999999" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.7848612936679605"/>
+<path d="M485 117.92C580 39.760000000000005 624 127.32 713 82.48S846 137.288 935 67.92" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.687398482930342"/>
+<path d="M485 118.8C580 42.400000000000006 624 123.8 713 82.7S846 134.12 935 68.8" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.604897994784475"/>
+<path d="M485 119.68C580 45.03999999999999 624 120.28 713 82.92S846 130.952 935 69.68" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.535062839274444"/>
+<path d="M485 120.56C580 47.68000000000001 624 116.75999999999999 713 83.14S846 127.78399999999999 935 70.56" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.4759486563803087"/>
+<path d="M485 121.44C580 50.31999999999999 624 113.24000000000001 713 83.36S846 124.616 935 71.44" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.4259095808785818"/>
+<path d="M485 122.32C580 52.96000000000001 624 109.72 713 83.58S846 121.448 935 72.32" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.3835524179359483"/>
+<path d="M485 123.2C580 55.60000000000001 624 106.19999999999999 713 83.8S846 118.27999999999999 935 73.2" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.34769785358679506"/>
+<path d="M485 124.08C580 58.239999999999995 624 102.68 713 84.02S846 115.112 935 74.08" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.31734762011132234"/>
+<path d="M485 124.96000000000001C580 60.879999999999995 624 99.16 713 84.24S846 111.94399999999999 935 74.96000000000001" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.2916567021281714"/>
+<path d="M485 125.84C580 63.52000000000001 624 95.63999999999999 713 84.46000000000001S846 108.77599999999998 935 75.84" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.2699098095597704"/>
+<path d="M485 126.72C580 66.16 624 92.12 713 84.68S846 105.608 935 76.72" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.2515014624274595"/>
+<path d="M485 127.6C580 68.80000000000001 624 88.6 713 84.9S846 102.44 935 77.6" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.23591913299451578"/>
+<path d="M485 128.48C580 71.44 624 85.08000000000001 713 85.12S846 99.27200000000002 935 78.47999999999999" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.2227289758983038"/>
+<path d="M485 129.36C580 74.08 624 81.56 713 85.34S846 96.10399999999998 935 79.36" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.2115637489679241"/>
+<path d="M485 130.24C580 76.72 624 78.03999999999999 713 85.56S846 92.93599999999998 935 80.24000000000001" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.20211258841710117"/>
+<path d="M485 131.12C580 79.35999999999999 624 74.52000000000001 713 85.78S846 89.768 935 81.12" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.1941123537318224"/>
+<path d="M485 132C580 82 624 71 713 86S846 86.6 935 82" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.18734030127589796"/>
+<path d="M485 132.88C580 84.64000000000001 624 67.47999999999999 713 86.22S846 83.43199999999999 935 82.88" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.1816078826319573"/>
+<path d="M485 133.76C580 87.28 624 63.96000000000001 713 86.44S846 80.26400000000001 935 83.75999999999999" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.1767554950104393"/>
+<path d="M485 134.64C580 89.92000000000002 624 60.44 713 86.66S846 77.096 935 84.64" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.17264803756673885"/>
+<path d="M485 135.52C580 92.56 624 56.91999999999999 713 86.88S846 73.928 935 85.52000000000001" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.16917114990488055"/>
+<path d="M485 136.4C580 95.19999999999999 624 53.400000000000006 713 87.1S846 70.75999999999999 935 86.4" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.1662280280396198"/>
+<path d="M485 137.28C580 97.84 624 49.879999999999995 713 87.32S846 67.59199999999998 935 87.28" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.16373672916655063"/>
+<path d="M485 138.16C580 100.48000000000002 624 46.359999999999985 713 87.54S846 64.42399999999998 935 88.16" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.16162789019925697"/>
+<path d="M485 139.04C580 103.12 624 42.84 713 87.76S846 61.256 935 89.03999999999999" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.15984279655270572"/>
+<path d="M485 139.92000000000002C580 105.75999999999999 624 39.31999999999999 713 87.98S846 58.087999999999994 935 89.92" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.15833174740368172"/>
+<path d="M485 140.8C580 108.39999999999998 624 35.80000000000001 713 88.2S846 54.920000000000016 935 90.8" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.1570526719136214"/>
+<path d="M485 141.68C580 111.03999999999999 624 32.28 713 88.42S846 51.75200000000001 935 91.68" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.15596995788652984"/>
+<path d="M485 142.56C580 113.68 624 28.75999999999999 713 88.64S846 48.583999999999975 935 92.56" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.1550534602493141"/>
+<path d="M485 143.44C580 116.32 624 25.24000000000001 713 88.86S846 45.416 935 93.44" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.15427766174850555"/>
+<path d="M485 144.32C580 118.96000000000001 624 21.72 713 89.08S846 42.24799999999999 935 94.32" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.15362096249537358"/>
+<path d="M485 145.2C580 121.60000000000002 624 18.19999999999999 713 89.3S846 39.079999999999984 935 95.2" fill="none" stroke="#0b88ff" stroke-width="1" opacity="0.15306507857884805"/>
+<rect width="900" height="160" fill="url(#g0fade)"/></g></g>
+<text x="38" y="56" class="name">E.D.I.T.H.</text>
+<text x="38" y="94" class="desc">Control Windows apps and audio by voice.</text>
+<text x="38" y="131" class="meta">Python  /  Edge TTS</text>
+<path d="M843 45l21-21m-19 0h19v19" stroke="#ffca14" fill="none" stroke-width="3.5"/>
+</svg>
