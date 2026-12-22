@@ -1,0 +1,126 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="900" height="326" viewBox="0 0 900 326" role="img" aria-labelledby="title desc">
+<title id="title">Aizayano</title>
+<desc id="desc">I build AI agents that work together. I build tools that search documents. I build apps for Android and Windows. I build image tools that run locally. I build cloud runtimes for AI agents. I turn tasks I repeat into tools you can reuse.</desc>
+<defs>
+ <linearGradient id="rear" gradientUnits="userSpaceOnUse" x1="822" y1="110" x2="972" y2="190">
+  <stop stop-color="#070b10"/><stop offset=".5" stop-color="#233040"/><stop offset=".75" stop-color="#0e151e"/><stop offset="1" stop-color="#020305"/>
+ </linearGradient>
+ <linearGradient id="steel" gradientUnits="userSpaceOnUse" x1="912" y1="82" x2="1056" y2="239">
+  <stop stop-color="#05070a"/><stop offset=".3" stop-color="#212d3e"/><stop offset=".5" stop-color="#51627a"/><stop offset=".505" stop-color="#131d2b"/><stop offset=".83" stop-color="#05080e"/><stop offset="1" stop-color="#081d37"/>
+ </linearGradient>
+ <linearGradient id="glint"><stop stop-color="#0b111a"/><stop offset=".57" stop-color="#869ab5"/><stop offset=".72" stop-color="#e2edff"/><stop offset="1" stop-color="#47546a"/></linearGradient>
+ <linearGradient id="front" x1=".32" y1=".2" x2=".65" y2=".69">
+  <stop stop-color="#04070c"/><stop offset=".34" stop-color="#192c44"/><stop offset=".57" stop-color="#091629"/><stop offset=".74" stop-color="#060b13"/><stop offset="1" stop-color="#010306"/>
+ </linearGradient>
+ <linearGradient id="light">
+  <stop stop-color="#0d1a2a" stop-opacity="0"/><stop offset=".31" stop-color="#295285"/><stop offset=".5" stop-color="#0981ff"/><stop offset=".64" stop-color="#ccfaff"/><stop offset=".78" stop-color="#008aff"/><stop offset="1" stop-color="#0054ff"/>
+ </linearGradient>
+ <linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="1230" y1="320" x2="1330" y2="470">
+  <stop stop-color="#111a27"/><stop offset=".22" stop-color="#405778"/><stop offset=".46" stop-color="#172538"/><stop offset=".7" stop-color="#0c1017"/><stop offset="1" stop-color="#010203"/>
+ </linearGradient>
+ <radialGradient id="halo"><stop stop-color="#0075ff" stop-opacity=".65"/><stop offset=".36" stop-color="#005dff" stop-opacity=".32"/><stop offset="1" stop-color="#003dba" stop-opacity="0"/></radialGradient>
+ <path id="seam" d="M552 502Q1068 319 1490 -2"/>
+ <path id="a" fill-rule="evenodd" d="M0 22Q14 5 35 5C60 5 73 19 73 42V83H50V75Q42 85 26 85C9 85 -1 75 -1 61C-1 43 12 36 35 36H49C48 24 31 18 13 34ZM49 51H35Q22 51 22 59C22 70 47 70 49 55Z"/>
+<style>
+@media (prefers-reduced-motion:no-preference){
+@keyframes line0{0%{opacity:0}0%{opacity:1}20%{opacity:0}100%{opacity:0}}
+.l0{animation:line0 24s steps(1,end) infinite}
+@keyframes line1{0%{opacity:0}20%{opacity:1}40%{opacity:0}100%{opacity:0}}
+.l1{animation:line1 24s steps(1,end) infinite}
+@keyframes line2{0%{opacity:0}40%{opacity:1}60%{opacity:0}100%{opacity:0}}
+.l2{animation:line2 24s steps(1,end) infinite}
+@keyframes line3{0%{opacity:0}60%{opacity:1}80%{opacity:0}100%{opacity:0}}
+.l3{animation:line3 24s steps(1,end) infinite}
+@keyframes line4{0%{opacity:0}80%{opacity:1}100%{opacity:0}100%{opacity:0}}
+.l4{animation:line4 24s steps(1,end) infinite}
+
+@keyframes type{0%{transform:translateX(0px);animation-timing-function:steps(29,end)}
+7.25%{transform:translateX(522px)}
+15.375%{transform:translateX(522px);animation-timing-function:steps(29,end)}
+19%{transform:translateX(0px)}
+20%{transform:translateX(0px);animation-timing-function:steps(28,end)}
+27%{transform:translateX(504px)}
+35.5%{transform:translateX(504px);animation-timing-function:steps(28,end)}
+39%{transform:translateX(0px)}
+40%{transform:translateX(0px);animation-timing-function:steps(29,end)}
+47.25%{transform:translateX(522px)}
+55.375%{transform:translateX(522px);animation-timing-function:steps(29,end)}
+59%{transform:translateX(0px)}
+60%{transform:translateX(0px);animation-timing-function:steps(29,end)}
+67.25%{transform:translateX(522px)}
+75.375%{transform:translateX(522px);animation-timing-function:steps(29,end)}
+79%{transform:translateX(0px)}
+80%{transform:translateX(0px);animation-timing-function:steps(29,end)}
+87.25%{transform:translateX(522px)}
+95.375%{transform:translateX(522px);animation-timing-function:steps(29,end)}
+99%{transform:translateX(0px)}
+100%{transform:translateX(0px)}}
+@keyframes blink{0%{opacity:1}8.83333%{opacity:0}10.25%{opacity:1}
+12.08333%{opacity:0}13.5%{opacity:1}
+28.58333%{opacity:0}30%{opacity:1}
+31.83333%{opacity:0}33.25%{opacity:1}
+48.83333%{opacity:0}50.25%{opacity:1}
+52.08333%{opacity:0}53.5%{opacity:1}
+68.83333%{opacity:0}70.25%{opacity:1}
+72.08333%{opacity:0}73.5%{opacity:1}
+88.83333%{opacity:0}90.25%{opacity:1}
+92.08333%{opacity:0}93.5%{opacity:1}
+100%{opacity:1}}
+.mask{animation:type 24s linear infinite}
+.caret{animation:blink 24s steps(1,end) infinite}
+}
+</style>
+</defs>
+<path fill="#010204" d="M0 0H1500V500H0Z"/>
+<g fill="#fffefa" transform="translate(52 93) scale(.715)">
+ <path fill-rule="evenodd" d="M0 83L39 -15H67L106 83H78L72 66H33L27 83ZM41 45H64L52.5 13Z"/>
+ <circle cx="122" cy="-11" r="12.5"/><path d="M110 8H134V83H110Z"/>
+ <path d="M142 8H210V25L173 63H210V83H141V66L178 28H142Z"/>
+ <use xlink:href="#a" x="216"/>
+ <path d="M292 8H319L337 53L354 8H380L348 86Q338 115 313 113L300 111L306 91Q320 96 325 83Z"/>
+ <use xlink:href="#a" x="378"/>
+ <path d="M461 8H484V17C499 -4 534 2 534 36V83H510V42C510 21 485 22 485 43V83H461Z"/>
+ <path fill-rule="evenodd" d="M540 46C540 -8 621 -8 621 46C621 99 540 99 540 46ZM564 46C564 71 597 71 597 46C597 20 564 20 564 46Z"/>
+ <path fill="#ffc400" d="M632 59H656V83H632Z"/>
+</g>
+<g transform="translate(24.888889 167) scale(.77777778)">
+<text x="38" y="59" fill="#fffefa" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="33" letter-spacing="-1.2">I build</text>
+<g font-family="Consolas,'Liberation Mono',monospace" font-size="29" fill="#6fbdff">
+<text class="l0" x="148 166 184 202 220 238 256 274 292 310 328 346 364 382 400 418 436 454 472 490 508 526 544 562 580 598 616 634 652" y="59" opacity="1">AI agents that work together.</text>
+<text class="l1" x="148 166 184 202 220 238 256 274 292 310 328 346 364 382 400 418 436 454 472 490 508 526 544 562 580 598 616 634" y="59" opacity="0">tools that search documents.</text>
+<text class="l2" x="148 166 184 202 220 238 256 274 292 310 328 346 364 382 400 418 436 454 472 490 508 526 544 562 580 598 616 634 652" y="59" opacity="0">apps for Android and Windows.</text>
+<text class="l3" x="148 166 184 202 220 238 256 274 292 310 328 346 364 382 400 418 436 454 472 490 508 526 544 562 580 598 616 634 652" y="59" opacity="0">image tools that run locally.</text>
+<text class="l4" x="148 166 184 202 220 238 256 274 292 310 328 346 364 382 400 418 436 454 472 490 508 526 544 562 580 598 616 634 652" y="59" opacity="0">cloud runtimes for AI agents.</text>
+</g>
+<g transform="translate(148 0)">
+<g class="mask" style="transform-origin:0 0" transform="translate(522 0)">
+<rect width="600" height="96" fill="#010204"/>
+<path class="caret" d="M2 64h16v4H2z" fill="#ffc400"/>
+</g></g>
+</g>
+<g transform="translate(240 0) scale(.44 .6)">
+<path fill="url(#rear)" d="M804 381L955 0H1500V500H804Z"/>
+<path fill="#05080e" d="M824 352L1065 0H1500V500H824Z"/>
+<path fill="url(#steel)" d="M655 500L1207 0H1500V500Z"/>
+<path fill="none" stroke="url(#glint)" d="M655 500L1207 0"/>
+<path fill="#010305" d="M1024 373L1296 0H1351Z"/>
+<path fill="url(#front)" d="M552 502Q1068 319 1490 -2H1500V502Z"/>
+<ellipse cx="0" cy="0" rx="380" ry="54" transform="translate(1160 220) rotate(-31.5)" fill="url(#halo)"/>
+<g fill="none" stroke="url(#light)">
+ <use xlink:href="#seam" stroke-width="14" opacity=".09"/>
+ <use xlink:href="#seam" stroke-width="6" opacity=".32"/>
+ <use xlink:href="#seam" stroke-width="2.4"/>
+</g>
+<path fill="url(#edge)" stroke="url(#glint)" d="M960 502Q1265 369 1503 170V503Z"/>
+<path fill="#030509" d="M1240 500L1500 300V500Z"/>
+</g>
+<defs>
+<linearGradient id="baseFold" x1="0" y1="0" x2="1" y2=".12">
+<stop stop-color="#0d131e"/><stop offset=".52" stop-color="#06090e"/><stop offset=".8" stop-color="#101928"/><stop offset="1" stop-color="#030508"/>
+</linearGradient>
+<linearGradient id="cut"><stop stop-color="#263344"/><stop offset=".64" stop-color="#101927"/><stop offset=".88" stop-color="#3679ba"/><stop offset="1" stop-color="#101821"/></linearGradient></defs>
+<path fill="url(#baseFold)" d="M0 255H558Q740 255 900 171V326H0Z"/>
+<path d="M0 255H558Q740 255 900 171" fill="none" stroke="url(#cut)"/>
+<path d="M615 326Q765 286 900 179V326" fill="url(#edge)"/>
+<path d="M724 326L900 213V326" fill="#020407"/>
+<text x="54" y="298" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#e0e6ef">I turn tasks I repeat into tools you can reuse.</text></svg>

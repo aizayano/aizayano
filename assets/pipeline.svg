@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="94" viewBox="0 0 900 94" role="img" aria-labelledby="t">
+<title id="t">Define, build, test, refine, share.</title>
+<defs><linearGradient id="flow"><stop stop-color="#010204"/><stop offset=".58" stop-color="#080e16"/><stop offset="1" stop-color="#010204"/></linearGradient></defs>
+<rect width="900" height="94" fill="url(#flow)"/><text x="94" y="56" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="27" letter-spacing="-.7" text-anchor="middle" fill="#fffefa">Define</text>
+<path transform="translate(182 47)" d="M-15 0H14M7-7 14 0 7 7" stroke="#45aaff" stroke-width="2" fill="none"/>
+<text x="271" y="56" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="27" letter-spacing="-.7" text-anchor="middle" fill="#fffefa">Build</text>
+<path transform="translate(359 47)" d="M-15 0H14M7-7 14 0 7 7" stroke="#45aaff" stroke-width="2" fill="none"/>
+<text x="448" y="56" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="27" letter-spacing="-.7" text-anchor="middle" fill="#fffefa">Test</text>
+<path transform="translate(536 47)" d="M-15 0H14M7-7 14 0 7 7" stroke="#45aaff" stroke-width="2" fill="none"/>
+<text x="625" y="56" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="27" letter-spacing="-.7" text-anchor="middle" fill="#fffefa">Refine</text>
+<path transform="translate(713 47)" d="M-15 0H14M7-7 14 0 7 7" stroke="#45aaff" stroke-width="2" fill="none"/>
+<text x="802" y="56" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="27" letter-spacing="-.7" text-anchor="middle" fill="#fffefa">Share<tspan fill="#ffc400">.</tspan></text>
+</svg>
